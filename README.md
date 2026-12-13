@@ -1,4 +1,4 @@
-# AI Desk Phone
+> **仓库说明：此前的仓库因账号原因被封禁；这是重新创建的新仓库。**`r`n`r`n# AI Desk Phone
 
 AI Desk Phone 是一套把 HG113 共电电话外壳改造成本地 AI 桌面电话的项目。
 
